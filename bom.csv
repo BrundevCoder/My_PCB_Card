@@ -1,4 +1,4 @@
-Designator,Footprint,Quantity,Value,LCSC Part #
+Designator,Footprint,Quantity,Value,LCSC Part #,JLCPCB Qty,Total Cost USD
 C1,0603,1,220n,C21120,20,$0.1560
 D1,0805,1,LED,C2296,20,$0.2960
 R1,0603,1,47,C23182,20,$0.0300
